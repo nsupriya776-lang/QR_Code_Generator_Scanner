@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QR Studio | Home</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="logo">QR Studio.</a>
+
+        <div class="nav-links">
+            <a href="/" class="active">Home</a>
+            <a href="/generate">Generate QR</a>
+            <a href="/scan">Scan QR</a>
+            <a href="/about">About Us</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+
+        <div class="hero-content">
+            <p class="small-heading">SIMPLE. QUICK. CONVENIENT.</p>
+
+            <h1>Create and Scan<br>QR Codes Easily.</h1>
+
+            <p class="hero-description">
+                A simple platform to generate QR codes from your text
+                or links and scan existing QR codes in just a few clicks.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="/generate" class="btn">Generate QR Code</a>
+                <a href="/scan" class="btn secondary-btn">Scan QR Code</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="qr-card">
+                <div class="qr-decoration">QR</div>
+                <div class="qr-pattern">
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=QR%20Studio" alt="QR Code Example">
+                </div>
+                <p>Scan. Connect. Share.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="features">
+
+        <h2>What You Can Do</h2>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <h3>Generate QR</h3>
+                <p>Create QR codes for your text, messages and website links.</p>
+                <a href="/generate">Explore →</a>
+            </div>
+
+            <div class="feature-card">
+                <h3>Scan QR</h3>
+                <p>Upload an image or use your webcam to read QR codes.</p>
+                <a href="/scan">Explore →</a>
+            </div>
+
+            <div class="feature-card">
+                <h3>Easy to Use</h3>
+                <p>A simple interface designed to make QR code operations easy.</p>
+                <a href="/about">Know More →</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2>QR Studio.</h2>
+                <p>
+                    A simple and convenient platform to generate,
+                    scan and manage QR codes effortlessly.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="/">Home</a>
+                <a href="/generate">Generate QR</a>
+                <a href="/scan">Scan QR</a>
+                <a href="/about">About Us</a>
+            </div>
+
+            <div class="footer-app">
+                <h3>Our Applications</h3>
+                <p>QR Code Generator</p>
+                <p>QR Code Scanner</p>
+                <p>Webcam QR Scanner</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 QR Studio. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

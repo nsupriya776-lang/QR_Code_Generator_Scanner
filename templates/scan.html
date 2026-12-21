@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QR Studio | Scan QR</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="logo">QR Studio.</a>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/generate">Generate QR</a>
+            <a href="/scan" class="active">Scan QR</a>
+            <a href="/about">About Us</a>
+        </div>
+    </nav>
+
+    <section class="page-heading">
+        <p class="small-heading">READ YOUR QR CODE</p>
+        <h1>QR Code Scanner</h1>
+        <p>Upload an image or scan directly using your camera.</p>
+    </section>
+
+    <section class="scanner-container">
+
+        <div class="tool-card">
+
+            <h2>Upload QR Image</h2>
+
+            <p>Select an image containing a QR code.</p>
+
+            <input type="file" id="qrFile" accept="image/*">
+
+            <button class="btn full-btn" onclick="scanUpload()">
+                Scan Image
+            </button>
+
+            <div id="uploadResult" class="output-area"></div>
+
+        </div>
+
+
+        <div class="tool-card">
+
+            <h2>Scan Using Webcam</h2>
+
+            <p>Start your camera and show a QR code.</p>
+
+            <video id="video" autoplay playsinline></video>
+
+            <div class="camera-buttons">
+
+                <button class="btn" onclick="startCamera()">
+                    Start Camera
+                </button>
+
+                <button class="btn" onclick="captureQR()">
+                    Capture & Scan
+                </button>
+
+                <button class="btn stop-btn" onclick="stopCamera()">
+                    Stop Camera
+                </button>
+
+            </div>
+
+            <canvas id="canvas" hidden></canvas>
+
+            <div id="cameraResult" class="output-area"></div>
+
+        </div>
+
+    </section>
+
+        <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2>QR Studio.</h2>
+                <p>
+                    A simple and convenient platform to generate,
+                    scan and manage QR codes effortlessly.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="/">Home</a>
+                <a href="/generate">Generate QR</a>
+                <a href="/scan">Scan QR</a>
+                <a href="/about">About Us</a>
+            </div>
+
+            <div class="footer-app">
+                <h3>Our Applications</h3>
+                <p>QR Code Generator</p>
+                <p>QR Code Scanner</p>
+                <p>Webcam QR Scanner</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 QR Studio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

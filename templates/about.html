@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QR Studio | About Us</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="logo">QR Studio.</a>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/generate">Generate QR</a>
+            <a href="/scan">Scan QR</a>
+            <a href="/about" class="active">About Us</a>
+        </div>
+    </nav>
+
+    <section class="page-heading">
+        <p class="small-heading">GET TO KNOW US</p>
+        <h1>About QR Studio</h1>
+        <p>A simple tool for creating and reading QR codes.</p>
+    </section>
+
+    <section class="about-section">
+
+        <div class="about-content">
+
+            <h2>Our Project</h2>
+
+            <p>
+                QR Studio is a simple web-based application developed
+                to make QR code generation and scanning easier.
+                Users can create QR codes using text or website links
+                and scan existing QR codes through uploaded images
+                or a webcam.
+            </p>
+
+            <p>
+                The main purpose of this project is to provide a
+                convenient way to share and access information
+                using QR codes.
+            </p>
+
+        </div>
+
+        <div class="about-content">
+
+            <h2>Technologies Used</h2>
+
+            <div class="technology-list">
+
+                <div class="technology-item">
+                    <h3>Python</h3>
+                    <p>Handles the main application logic.</p>
+                </div>
+
+                <div class="technology-item">
+                    <h3>Flask</h3>
+                    <p>Connects the frontend with the backend.</p>
+                </div>
+
+                <div class="technology-item">
+                    <h3>qrcode</h3>
+                    <p>Creates QR code images.</p>
+                </div>
+
+                <div class="technology-item">
+                    <h3>OpenCV</h3>
+                    <p>Detects and reads QR codes.</p>
+                </div>
+
+                <div class="technology-item">
+                    <h3>HTML & CSS</h3>
+                    <p>Builds and styles the website.</p>
+                </div>
+
+                <div class="technology-item">
+                    <h3>JavaScript</h3>
+                    <p>Handles user interactions and webcam access.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="about-content project-purpose">
+
+            <h2>Why QR Studio?</h2>
+
+            <p>
+                Our goal is to keep QR code operations simple,
+                accessible and convenient. Whether you want to
+                share a link or read information from a QR code,
+                everything is available in one place.
+            </p>
+
+            <a href="/generate" class="btn">Try It Now</a>
+
+        </div>
+
+    </section>
+
+        <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2>QR Studio.</h2>
+                <p>
+                    A simple and convenient platform to generate,
+                    scan and manage QR codes effortlessly.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="/">Home</a>
+                <a href="/generate">Generate QR</a>
+                <a href="/scan">Scan QR</a>
+                <a href="/about">About Us</a>
+            </div>
+
+            <div class="footer-app">
+                <h3>Our Applications</h3>
+                <p>QR Code Generator</p>
+                <p>QR Code Scanner</p>
+                <p>Webcam QR Scanner</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 QR Studio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
